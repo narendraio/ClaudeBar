@@ -1,0 +1,14 @@
+# Swift Package Manager
+/.build/
+.swiftpm/
+DerivedData/
+
+# Built app bundle (produced by ./build.sh)
+/ClaudeBar.app/
+
+# macOS
+.DS_Store
+
+# Xcode user state
+*.xcuserstate
+xcuserdata/
